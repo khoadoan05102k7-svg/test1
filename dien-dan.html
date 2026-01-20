@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Diễn đàn sinh viên</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-light">
+
+<!-- ===== HEADER ===== -->
+<header class="navbar">
+  <a href="index.html" class="logo">
+    <img src="fpt-logo.png" alt="FPT Education">
+  </a>
+
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="hoc-tap.html">Học tập</a>
+    <a href="dien-dan.html" class="active">Diễn đàn</a>
+    <a href="gioi-thieu.html">Giới thiệu</a>
+    <a href="coc-support.html">Cóc Support</a>
+  </nav>
+</header>
+
+<!-- ===== DIỄN ĐÀN ===== -->
+<section class="forum page">
+
+  <h1>💬 Diễn đàn sinh viên</h1>
+  <p class="forum-desc">
+    Nơi sinh viên trao đổi, đặt câu hỏi và chia sẻ kinh nghiệm học tập.
+  </p>
+
+  <!-- ===== ADMIN (ẨN – PHÍM TẮT) ===== -->
+  <div class="admin-box" id="admin-box" style="display:none">
+    <input type="password" id="admin-pass" placeholder="Mật khẩu admin">
+    <button onclick="loginAdmin()">Đăng nhập Admin</button>
+    <button onclick="logoutAdmin()">Đăng xuất</button>
+  </div>
+
+  <!-- ===== THỐNG KÊ ===== -->
+  <div class="forum-stats" id="forum-stats" style="display:none"></div>
+
+  <!-- ===== FORM ĐĂNG BÀI ===== -->
+  <div class="forum-post-box">
+    <h3>✍️ Đăng bài mới</h3>
+
+    <input type="text"
+           id="post-title"
+           placeholder="Tiêu đề bài viết">
+
+    <textarea id="post-content"
+              placeholder="Nội dung bài viết..."></textarea>
+
+    <button class="btn-coc" onclick="addPost()">Đăng bài</button>
+  </div>
+
+  <!-- ===== TÌM KIẾM ===== -->
+  <input type="text"
+         id="search"
+         class="forum-search"
+         placeholder="🔍 Tìm kiếm bài viết..."
+         oninput="searchPost()">
+
+  <!-- ===== DANH SÁCH BÀI ===== -->
+  <div id="forum-list"></div>
+
+</section>
+
+<!-- ===== KẾT NỐI JS ===== -->
+<script src="forum.js"></script>
+
+</body>
+</html>
